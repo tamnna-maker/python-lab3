@@ -1,0 +1,3 @@
+Python Basics,James Brown,1111,Available
+Data Science Intro,Andrew Ng,2222,Available
+Machine Learning,Tom Hardy,3333,Available
